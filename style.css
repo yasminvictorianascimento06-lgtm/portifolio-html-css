@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --cor-primaria: black;
+  --cor-secundaria: white;
+  --cor-terciaria: #22d4fd;
+}
+
+body {
+  /* height: 100vh; */
+  box-sizing: border-box;
+  background-color: var(--cor-primaria);
+  color: var(--cor-secundaria);
+}
+
+.cabecalho {
+  padding: 4% 0 0 5%;
+}
+
+.cabecalho_menu {
+  display:flex;
+  gap: 60px;
+}
+
+.cabecalho_menu_link {
+ font-family:"montserrat", sans-serif;
+ font-size: 24px;
+ font-weight: 600;
+ color: var(--cor-terciaria);
+ text-decoration: none;
+}
+
+.apresentacao { 
+  padding: 10% 5%; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.apresentacao_conteudo { 
+  width: 615px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.apresentacao_conteudo_titulo {
+  font-size: 34px;
+font-family: "krona one",sans-serif;
+}
+
+.titulo-destaque {
+  color: var(--cor-terciaria);
+}
+
+.apresentacao_conteudo_texto {
+  font-size: 28px;
+  font-family: "monstserrat",sans-serif;
+  font-weight: 400;
+}
+
+.apresentacao_conteudo_links {
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+gap: 32px;
+}
+
+.apresentacao_conteudo_link_subtitulo{
+font-size: "krona one",sans-serif;
+font-weight: 400;
+font-size: 24px;
+}
+
+.apresentacao_conteudo_links_ancora {
+  /* background-color: #22d4fd; */
+  display: flex;
+ justify-content: center;
+ gap: 16;
+ border: 2px solid var(--cor-terciaria);
+ width: 375px;
+ text-align: center;
+ border-radius: 16px;
+ text-decoration: none;
+ font-size: 24px;
+ padding: 21.5px 0;
+ color: var(--cor-secundaria);
+ font-family: "monstserrat",sans-serif;
+ font-weight: 600;
+}
+
+.apresentacao_conteudo_links_ancora:hover{
+  background-color: palevioletred;
+}
+
+.rodape{
+ background-color: var(--cor-terciaria);
+ color: var(--cor-primaria);
+ padding: 24px;
+ text-align: center;
+ font-family: "monstserrat",sans-serif;
+ font-weight: 400;
+ font-size: 24px;
+}
